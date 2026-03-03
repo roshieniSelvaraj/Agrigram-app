@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+
+@layer base {
+  :root {
+    --background: 85 20% 97%;
+    --foreground: 150 30% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 150 30% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 30% 10%;
+
+    --primary: 142 55% 35%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 38 70% 55%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 85 15% 92%;
+    --muted-foreground: 150 10% 45%;
+
+    --accent: 142 30% 90%;
+    --accent-foreground: 142 55% 25%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 142 15% 85%;
+    --input: 142 15% 85%;
+    --ring: 142 55% 35%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 142 20% 96%;
+    --sidebar-foreground: 150 20% 20%;
+    --sidebar-primary: 142 55% 35%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 142 20% 90%;
+    --sidebar-accent-foreground: 142 55% 25%;
+    --sidebar-border: 142 15% 88%;
+    --sidebar-ring: 142 55% 35%;
+
+    --success: 142 60% 40%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 38 90% 10%;
+    --info: 200 80% 50%;
+    --info-foreground: 0 0% 100%;
+
+    --gradient-earth: linear-gradient(135deg, hsl(142, 55%, 35%), hsl(85, 40%, 45%));
+    --gradient-sunset: linear-gradient(135deg, hsl(38, 70%, 55%), hsl(25, 80%, 50%));
+    --gradient-hero: linear-gradient(180deg, hsl(85, 20%, 97%) 0%, hsl(142, 20%, 92%) 100%);
+    --shadow-card: 0 2px 12px -2px hsl(142 30% 30% / 0.08);
+    --shadow-elevated: 0 8px 30px -8px hsl(142 30% 30% / 0.15);
+  }
+
+  .dark {
+    --background: 150 20% 8%;
+    --foreground: 85 15% 92%;
+
+    --card: 150 18% 12%;
+    --card-foreground: 85 15% 92%;
+
+    --popover: 150 18% 12%;
+    --popover-foreground: 85 15% 92%;
+
+    --primary: 142 55% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 38 60% 50%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 150 15% 18%;
+    --muted-foreground: 85 10% 60%;
+
+    --accent: 142 20% 20%;
+    --accent-foreground: 142 40% 70%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 150 15% 20%;
+    --input: 150 15% 20%;
+    --ring: 142 55% 45%;
+
+    --sidebar-background: 150 18% 10%;
+    --sidebar-foreground: 85 15% 85%;
+    --sidebar-primary: 142 55% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 142 20% 18%;
+    --sidebar-accent-foreground: 142 40% 70%;
+    --sidebar-border: 150 15% 18%;
+    --sidebar-ring: 142 55% 45%;
+
+    --success: 142 50% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 80% 50%;
+    --warning-foreground: 38 80% 10%;
+    --info: 200 70% 50%;
+    --info-foreground: 0 0% 100%;
+
+    --gradient-earth: linear-gradient(135deg, hsl(142, 45%, 30%), hsl(85, 30%, 35%));
+    --gradient-sunset: linear-gradient(135deg, hsl(38, 60%, 45%), hsl(25, 70%, 40%));
+    --gradient-hero: linear-gradient(180deg, hsl(150, 20%, 8%) 0%, hsl(142, 15%, 12%) 100%);
+    --shadow-card: 0 2px 12px -2px hsl(0 0% 0% / 0.3);
+    --shadow-elevated: 0 8px 30px -8px hsl(0 0% 0% / 0.5);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold;
+  }
+}
+
+@layer utilities {
+  .gradient-earth {
+    background: var(--gradient-earth);
+  }
+  .gradient-sunset {
+    background: var(--gradient-sunset);
+  }
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+}
